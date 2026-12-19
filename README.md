@@ -2,6 +2,22 @@
 
 <!-- Write one or two lines about yourself here: what you study or work on, and what you are learning. -->
 
+## 📊 Data projects: does machine learning beat simple methods?
+
+In December 2026 I built three data projects for Ts. Dr. Mohd Hazli bin Mohamed Zabil at UNITEN (Universiti Tenaga Nasional). They share one question. Once the test is fair, does machine learning really beat a simple method that anyone could do by hand? Each project is a single web page that works on a phone and offline.
+
+| [![Electricity dashboard](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/01-energy-dashboard/assets/preview-2026-12-18.png)](https://hsfhmmni.github.io/uniten-projects/01-energy-dashboard/) | [![Electricity forecast](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/02-electricity-forecast/assets/preview-2026-12-18.png)](https://hsfhmmni.github.io/uniten-projects/02-electricity-forecast/) | [![Ringgit forecast](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/03-ringgit-forecast/assets/preview-2026-12-18.png)](https://hsfhmmni.github.io/uniten-projects/03-ringgit-forecast/) |
+|:---:|:---:|:---:|
+| **Malaysia's electricity, 2018-2024.** The data foundation, with every figure checked against its official source | **Can machine learning forecast electricity use?** No. A one-line rule missed by 2.4%, against 5.4% for the best model | **Can machine learning predict the ringgit?** No. The best model scored 51.4%, a coin flip scores 50% and a simple rule 53.1% |
+
+- **Fair tests:** the rules for winning were fixed before any result, an automatic test checks that no model can see the future, and every added input has to beat random numbers.
+- **More than accuracy:** methods are also ranked on how steady they are and on whether their explanations hold up, using a published fuzzy ranking method whose scores my code reproduces exactly.
+- **Robustness:** for the ringgit, small errors in the data changed which inputs the models relied on more than their accuracy.
+
+Live pages: [electricity dashboard](https://hsfhmmni.github.io/uniten-projects/01-energy-dashboard/) · [electricity forecast](https://hsfhmmni.github.io/uniten-projects/02-electricity-forecast/) · [ringgit forecast](https://hsfhmmni.github.io/uniten-projects/03-ringgit-forecast/) · Code: [hsfhmmni/uniten-projects](https://github.com/hsfhmmni/uniten-projects) · Built with help from AI coding tools.
+
+**Tools:** Python · pandas · scikit-learn · SHAP · SciPy · Plotly · Matplotlib · GitHub Actions · GitHub Pages
+
 ## 🔬 Research: MYSSP 2026, Project A-5
 
 From October to November 2026 I took part in **MYSSP**, working in a team of three on **Project A-5**, mentored by Alizishaan Khatri.
