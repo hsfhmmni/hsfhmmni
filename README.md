@@ -1,20 +1,26 @@
-# Hi, I'm hsfhmmni 👋
+# Hi, I'm Hasif 👋
 
-<!-- Write one or two lines about yourself here: what you study or work on, and what you are learning. -->
+I use Python to explore Malaysia’s economy, study how language models work and animate maths problems.
 
-## 📊 Data projects: does machine learning beat simple methods?
+## 📊 Malaysia’s energy, economy and ringgit
 
-In December 2026 I built three data projects for Ts. Dr. Mohd Hazli bin Mohamed Zabil at UNITEN (Universiti Tenaga Nasional). They share one question. Once the test is fair, does machine learning really beat a simple method that anyone could do by hand? Each project is a single web page that works on a phone and offline.
+In December 2026, I built four interactive projects for Ts. Dr. Mohd Hazli bin Mohamed Zabil at Universiti Tenaga Nasional (UNITEN). I started by checking Malaysia’s electricity data, then used it to ask how demand changes as factories produce more.
 
-| [![Electricity dashboard](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/01-energy-dashboard/assets/preview-2026-12-18.png)](https://hsfhmmni.github.io/uniten-projects/01-energy-dashboard/) | [![Electricity forecast](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/02-electricity-forecast/assets/preview-2026-12-18.png)](https://hsfhmmni.github.io/uniten-projects/02-electricity-forecast/) | [![Ringgit forecast](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/03-ringgit-forecast/assets/preview-2026-12-18.png)](https://hsfhmmni.github.io/uniten-projects/03-ringgit-forecast/) |
-|:---:|:---:|:---:|
-| **Malaysia's electricity, 2018-2024.** The data foundation, with every figure checked against its official source | **Can machine learning forecast electricity use?** No. A one-line rule missed by 2.4%, against 5.4% for the best model | **Can machine learning predict the ringgit?** No. The best model scored 51.4%, a coin flip scores 50% and a simple rule 53.1% |
+**[Does electricity use track manufacturing?](https://hsfhmmni.github.io/uniten-projects/04-energy-economy/)** From 2019 to 2024, manufacturing growth and commercial electricity growth moved together closely (correlation +0.77). When I excluded year-on-year comparisons involving 2020 or 2021, the correlation fell to −0.15. You can switch those years on and off in the dashboard to see how much they change the result.
 
-- **Fair tests:** the rules for winning were fixed before any result, an automatic test checks that no model can see the future, and every added input has to beat random numbers.
-- **More than accuracy:** methods are also ranked on how steady they are and on whether their explanations hold up, using a published fuzzy ranking method whose scores my code reproduces exactly.
-- **Robustness:** for the ringgit, small errors in the data changed which inputs the models relied on more than their accuracy.
+| [01 · Electricity dashboard](https://hsfhmmni.github.io/uniten-projects/01-energy-dashboard/) | [02 · Electricity forecast](https://hsfhmmni.github.io/uniten-projects/02-electricity-forecast/) |
+|:---:|:---:|
+| [![Electricity dashboard](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/01-energy-dashboard/assets/preview-2026-12-18.png)](https://hsfhmmni.github.io/uniten-projects/01-energy-dashboard/) | [![Electricity forecast](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/02-electricity-forecast/assets/preview-2026-12-18.png)](https://hsfhmmni.github.io/uniten-projects/02-electricity-forecast/) |
+| Explore Malaysia’s electricity use from 2018 to 2024 and see where official sources disagree. | A one-line rule had a forecast error of 2.4%, compared with 5.4% for the best machine learning model. |
+| **[03 · Ringgit forecast](https://hsfhmmni.github.io/uniten-projects/03-ringgit-forecast/)** | **[04 · Electricity and the economy](https://hsfhmmni.github.io/uniten-projects/04-energy-economy/)** |
+| [![Ringgit forecast](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/03-ringgit-forecast/assets/preview-2026-12-18.png)](https://hsfhmmni.github.io/uniten-projects/03-ringgit-forecast/) | [![Electricity and the economy](https://raw.githubusercontent.com/hsfhmmni/uniten-projects/main/04-energy-economy/assets/preview-2026-12-19.png)](https://hsfhmmni.github.io/uniten-projects/04-energy-economy/) |
+| The best model predicted the ringgit’s direction correctly 51.4% of the time. A simple rule scored 53.1%. | Adding manufacturing data cut the random forest’s three-month forecast error by 9.71%. A simple growth rule still did better overall. |
 
-Live pages: [electricity dashboard](https://hsfhmmni.github.io/uniten-projects/01-energy-dashboard/) · [electricity forecast](https://hsfhmmni.github.io/uniten-projects/02-electricity-forecast/) · [ringgit forecast](https://hsfhmmni.github.io/uniten-projects/03-ringgit-forecast/) · Code: [hsfhmmni/uniten-projects](https://github.com/hsfhmmni/uniten-projects) · Built with help from AI coding tools.
+For the electricity and ringgit forecasts, I set the rules before testing, checked that models could only use information available at the time and compared economic indicators with random inputs. I also tested how small changes in the data affected the models’ explanations.
+
+[Compare six Southeast Asian economies](https://hsfhmmni.github.io/uniten-projects/04-energy-economy/output/asean.html) · [Explore the code, data and methods](https://github.com/hsfhmmni/uniten-projects)
+
+I built these projects with help from AI coding tools. Every number here can be traced to the project results or their cited sources.
 
 **Tools:** Python · pandas · scikit-learn · SHAP · SciPy · Plotly · Matplotlib · GitHub Actions · GitHub Pages
 
